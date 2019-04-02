@@ -1,24 +1,24 @@
-A place to talk about TimeManager
+# A place to talk about TimeManager
 
 a model de data
 
 2 table: activities , instances
 
 
-	Activities
+	## Activities
 
 * _id
 * name
 
 
-	Instances
+	## Instances
 
 * _id
 * activityId
 * startTime
 * endTime
 
-	Pauses
+	## Pauses
 
 * _id
 * instanceId
