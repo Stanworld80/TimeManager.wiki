@@ -7,6 +7,7 @@ a model de data
 
 	Activities
 _id
+
 name
 
 
@@ -17,14 +18,11 @@ activityId
 startTime
 endTime
 
-
 	Pauses
 
 _id
 instanceId
 startPauseTime
 endPauseTime
-
-
 
 Dans un MVP on pourra ne pas prendre en compte les pauses
