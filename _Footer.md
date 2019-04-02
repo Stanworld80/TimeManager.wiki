@@ -6,23 +6,23 @@ a model de data
 
 
 	Activities
-_id
 
-name
+* _id
+* name
 
 
 	Instances
 
-_id
-activityId
-startTime
-endTime
+* _id
+* activityId
+* startTime
+* endTime
 
 	Pauses
 
-_id
-instanceId
-startPauseTime
-endPauseTime
+* _id
+* instanceId
+* startPauseTime
+* endPauseTime
 
 Dans un MVP on pourra ne pas prendre en compte les pauses
