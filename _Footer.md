@@ -28,4 +28,4 @@ instances
 
 In the first MVP(Minimal viable product) we will ignore the Pause
  
-**27:04:2019** - TODO : We need to insert data into the Instances table
+**27:04:2019** - # **TODO** : We need to insert data into the Instances table
