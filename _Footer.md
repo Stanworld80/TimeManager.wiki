@@ -1,8 +1,10 @@
 # A place to talk about TimeManager
 
-a model de data
+a model of data
 
-2 table: activities , instances
+2 tables: 
+activities  
+instances
 
 ## Activities
 
@@ -24,4 +26,4 @@ a model de data
 * startPauseTime
 * endPauseTime
 
-Dans un MVP on pourra ne pas prendre en compte les pauses
+In the first MVP(Minimal viable product) we will ignore the Pause
