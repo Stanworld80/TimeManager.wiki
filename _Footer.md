@@ -16,6 +16,8 @@ suggestion of news features :
 
 - ArtificialInteliggence for descicion helpers
 
+- Interaction with Google Agenda ?
+
 
 
 
